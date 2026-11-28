@@ -5,8 +5,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0066-plus-one) |
+| [0682-baseball-game](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0682-baseball-game) |
 ## Math
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0066-plus-one) |
+## Stack
+|  |
+| ------- |
+| [0682-baseball-game](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0682-baseball-game) |
+## Simulation
+|  |
+| ------- |
+| [0682-baseball-game](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0682-baseball-game) |
 <!---LeetCode Topics End-->
