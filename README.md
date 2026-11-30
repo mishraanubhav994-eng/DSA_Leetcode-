@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0066-plus-one](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0066-plus-one) |
 | [0682-baseball-game](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0682-baseball-game) |
+| [0867-transpose-matrix](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0867-transpose-matrix) |
 | [1672-richest-customer-wealth](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1672-richest-customer-wealth) |
 ## Math
 |  |
@@ -19,8 +20,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0682-baseball-game) |
+| [0867-transpose-matrix](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0867-transpose-matrix) |
 ## Matrix
 |  |
 | ------- |
+| [0867-transpose-matrix](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0867-transpose-matrix) |
 | [1672-richest-customer-wealth](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1672-richest-customer-wealth) |
 <!---LeetCode Topics End-->
