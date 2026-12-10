@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0832-flipping-an-image](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0867-transpose-matrix) |
 | [1470-shuffle-the-array](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1470-shuffle-the-array) |
+| [1588-sum-of-all-odd-length-subarrays](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1672-richest-customer-wealth](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1672-richest-customer-wealth) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1920-build-array-from-permutation](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1920-build-array-from-permutation) |
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0066-plus-one) |
+| [1588-sum-of-all-odd-length-subarrays](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [3516-find-closest-person](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/3516-find-closest-person) |
 ## Stack
@@ -100,4 +102,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/2778-sum-of-squares-of-special-elements) |
+## Prefix Sum
+|  |
+| ------- |
+| [1588-sum-of-all-odd-length-subarrays](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1588-sum-of-all-odd-length-subarrays) |
 <!---LeetCode Topics End-->
