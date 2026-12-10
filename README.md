@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1920-build-array-from-permutation](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2778-sum-of-squares-of-special-elements](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2942-find-words-containing-character](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/2942-find-words-containing-character) |
 | [3668-restore-finishing-order](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/3668-restore-finishing-order) |
 ## Math
@@ -98,4 +99,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1863-sum-of-all-subset-xor-totals) |
+| [2778-sum-of-squares-of-special-elements](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/2778-sum-of-squares-of-special-elements) |
 <!---LeetCode Topics End-->
