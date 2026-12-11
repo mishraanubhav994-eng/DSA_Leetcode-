@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0867-transpose-matrix](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0867-transpose-matrix) |
 | [1470-shuffle-the-array](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1470-shuffle-the-array) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1588-sum-of-all-odd-length-subarrays) |
+| [1662-check-if-two-string-arrays-are-equivalent](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1672-richest-customer-wealth](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1672-richest-customer-wealth) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1920-build-array-from-permutation](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1920-build-array-from-permutation) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [1662-check-if-two-string-arrays-are-equivalent](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2942-find-words-containing-character](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/2942-find-words-containing-character) |
 ## Tree
