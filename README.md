@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1920-build-array-from-permutation](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1929-concatenation-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2418-sort-the-people](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/2418-sort-the-people) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2942-find-words-containing-character](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/2942-find-words-containing-character) |
 | [3668-restore-finishing-order](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/3668-restore-finishing-order) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2418-sort-the-people](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/2418-sort-the-people) |
 | [2942-find-words-containing-character](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/2942-find-words-containing-character) |
 ## Tree
 |  |
@@ -90,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [2418-sort-the-people](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/2418-sort-the-people) |
 | [3668-restore-finishing-order](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/3668-restore-finishing-order) |
 ## Backtracking
 |  |
@@ -108,4 +111,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1588-sum-of-all-odd-length-subarrays) |
+## Sorting
+|  |
+| ------- |
+| [2418-sort-the-people](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/2418-sort-the-people) |
 <!---LeetCode Topics End-->
