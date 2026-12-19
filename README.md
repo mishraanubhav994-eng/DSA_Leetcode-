@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1672-richest-customer-wealth](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1672-richest-customer-wealth) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1920-build-array-from-permutation](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1920-build-array-from-permutation) |
 | [1929-concatenation-of-array](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1929-concatenation-of-array) |
@@ -57,12 +58,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0832-flipping-an-image](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0832-flipping-an-image) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/3688-bitwise-or-of-even-numbers-in-an-array) |
 ## String
 |  |
 | ------- |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
+| [1684-count-the-number-of-consistent-strings](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1684-count-the-number-of-consistent-strings) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/2011-final-value-of-variable-after-performing-operations) |
 | [2418-sort-the-people](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/2418-sort-the-people) |
 | [2942-find-words-containing-character](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/2942-find-words-containing-character) |
@@ -95,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [1684-count-the-number-of-consistent-strings](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1684-count-the-number-of-consistent-strings) |
 | [2418-sort-the-people](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/2418-sort-the-people) |
 | [3668-restore-finishing-order](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/3668-restore-finishing-order) |
 ## Backtracking
@@ -118,4 +122,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2418-sort-the-people](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/2418-sort-the-people) |
+## Counting
+|  |
+| ------- |
+| [1684-count-the-number-of-consistent-strings](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1684-count-the-number-of-consistent-strings) |
 <!---LeetCode Topics End-->
