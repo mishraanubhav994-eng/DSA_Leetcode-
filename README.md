@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0682-baseball-game) |
 | [0832-flipping-an-image](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0867-transpose-matrix) |
+| [0973-k-closest-points-to-origin](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1046-last-stone-weight) |
 | [1470-shuffle-the-array](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1470-shuffle-the-array) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1588-sum-of-all-odd-length-subarrays) |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0066-plus-one) |
+| [0973-k-closest-points-to-origin](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0973-k-closest-points-to-origin) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [3516-find-closest-person](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/3516-find-closest-person) |
@@ -131,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0215-kth-largest-element-in-an-array) |
+| [0973-k-closest-points-to-origin](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0973-k-closest-points-to-origin) |
 | [2418-sort-the-people](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/2418-sort-the-people) |
 ## Counting
 |  |
@@ -141,13 +144,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0215-kth-largest-element-in-an-array) |
+| [0973-k-closest-points-to-origin](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1046-last-stone-weight) |
 ## Divide and Conquer
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0215-kth-largest-element-in-an-array) |
+| [0973-k-closest-points-to-origin](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0973-k-closest-points-to-origin) |
 ## Quickselect
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0215-kth-largest-element-in-an-array) |
+| [0973-k-closest-points-to-origin](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0973-k-closest-points-to-origin) |
+## Geometry
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0973-k-closest-points-to-origin) |
+## K-D Tree
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0973-k-closest-points-to-origin) |
 <!---LeetCode Topics End-->
