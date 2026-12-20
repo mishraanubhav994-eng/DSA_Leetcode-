@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0066-plus-one) |
+| [0215-kth-largest-element-in-an-array](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0215-kth-largest-element-in-an-array) |
 | [0682-baseball-game](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0682-baseball-game) |
 | [0832-flipping-an-image](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0867-transpose-matrix) |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0215-kth-largest-element-in-an-array) |
 | [2418-sort-the-people](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/2418-sort-the-people) |
 ## Counting
 |  |
@@ -138,5 +140,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0215-kth-largest-element-in-an-array) |
 | [1046-last-stone-weight](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1046-last-stone-weight) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0215-kth-largest-element-in-an-array) |
+## Quickselect
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0215-kth-largest-element-in-an-array) |
 <!---LeetCode Topics End-->
