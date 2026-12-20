@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2418-sort-the-people](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/2418-sort-the-people) |
 | [2942-find-words-containing-character](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/2942-find-words-containing-character) |
 | [3110-score-of-a-string](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/3110-score-of-a-string) |
+| [3541-find-most-frequent-vowel-and-consonant](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 ## Tree
 |  |
 | ------- |
@@ -105,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0771-jewels-and-stones](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0771-jewels-and-stones) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1684-count-the-number-of-consistent-strings) |
 | [2418-sort-the-people](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/2418-sort-the-people) |
+| [3541-find-most-frequent-vowel-and-consonant](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3668-restore-finishing-order](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/3668-restore-finishing-order) |
 ## Backtracking
 |  |
@@ -131,4 +133,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1684-count-the-number-of-consistent-strings](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1684-count-the-number-of-consistent-strings) |
+| [3541-find-most-frequent-vowel-and-consonant](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 <!---LeetCode Topics End-->
