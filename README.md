@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0973-k-closest-points-to-origin](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0973-k-closest-points-to-origin) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1863-sum-of-all-subset-xor-totals) |
+| [3280-convert-date-to-binary](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/3280-convert-date-to-binary) |
 | [3516-find-closest-person](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/3516-find-closest-person) |
 ## Stack
 |  |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2418-sort-the-people](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/2418-sort-the-people) |
 | [2942-find-words-containing-character](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/2942-find-words-containing-character) |
 | [3110-score-of-a-string](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/3110-score-of-a-string) |
+| [3280-convert-date-to-binary](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/3280-convert-date-to-binary) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3794-reverse-string-prefix](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/3794-reverse-string-prefix) |
 ## Tree
