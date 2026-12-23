@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0295-find-median-from-data-stream](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0295-find-median-from-data-stream) |
 | [0832-flipping-an-image](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0832-flipping-an-image) |
 | [3794-reverse-string-prefix](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/3794-reverse-string-prefix) |
 ## Bit Manipulation
@@ -141,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0215-kth-largest-element-in-an-array) |
+| [0295-find-median-from-data-stream](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0295-find-median-from-data-stream) |
 | [0973-k-closest-points-to-origin](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0973-k-closest-points-to-origin) |
 | [2418-sort-the-people](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/2418-sort-the-people) |
 ## Counting
@@ -152,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0215-kth-largest-element-in-an-array) |
+| [0295-find-median-from-data-stream](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0295-find-median-from-data-stream) |
 | [0973-k-closest-points-to-origin](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/1046-last-stone-weight) |
 ## Divide and Conquer
@@ -172,4 +175,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0973-k-closest-points-to-origin) |
+## Design
+|  |
+| ------- |
+| [0295-find-median-from-data-stream](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0295-find-median-from-data-stream) |
+## Data Stream
+|  |
+| ------- |
+| [0295-find-median-from-data-stream](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0295-find-median-from-data-stream) |
 <!---LeetCode Topics End-->
