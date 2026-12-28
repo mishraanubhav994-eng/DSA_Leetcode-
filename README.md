@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0832-flipping-an-image](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/0832-flipping-an-image) |
 | [2000-reverse-prefix-of-word](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/2000-reverse-prefix-of-word) |
 | [3794-reverse-string-prefix](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/3794-reverse-string-prefix) |
+| [3884-first-matching-character-from-both-ends](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/3884-first-matching-character-from-both-ends) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3280-convert-date-to-binary](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/3280-convert-date-to-binary) |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/3541-find-most-frequent-vowel-and-consonant) |
 | [3794-reverse-string-prefix](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/3794-reverse-string-prefix) |
+| [3884-first-matching-character-from-both-ends](https://github.com/mishraanubhav994-eng/DSA_Leetcode-/tree/master/3884-first-matching-character-from-both-ends) |
 ## Tree
 |  |
 | ------- |
